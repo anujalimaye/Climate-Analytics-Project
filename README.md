@@ -1,6 +1,6 @@
 # Energy & Climate Analytics — Natural Capital and GDP
 
-An econometric study of how different forms of natural and produced capital relate to economic output (GDP) across countries from 1995 to 2020. The notebook replicates a published Natural Capital paper on 126 countries and extends it with a fossil/mineral split on a 76-country subsample.
+An econometric study of how different forms of natural and produced capital relate to economic output (GDP) across countries from 1995 to 2020. The notebook replicates a published Natural Capital paper on 126 countries and extends it with a fossil fuel  and mineral split(for the non-renewable resources) on a 76-country subsample.
 
 ## What the project does
 
@@ -31,8 +31,10 @@ energy-climate-analytics/
 ├── notebooks/
 │   └── KLNFMR_single_file_analysis.ipynb   ← the main analysis
 ├── data/
-│   ├── GDP_266_countries.csv               ← supplementary World Bank GDP data
-│   └── GDP_266_countries_metadata.csv
+│   ├── GDP_266_countries.csv
+|   └── GDP_266_countries_metadata.csv
+|   └── GDP_Chained_2019_126Countries.csv      ← supplementary World Bank GDP data
+│   └── NC_Data.csv
 ├── outputs/                                ← analysis results (CSV)
 │   ├── klnr_126_panel_data.csv
 │   ├── klfmr_76_split_panel_data.csv
@@ -69,14 +71,10 @@ pip install -r requirements.txt
 
 ### 4. Provide the source data files
 
-> ⚠️ **Two source CSVs are required to re-run the notebook end-to-end and are NOT included in this repository:**
+> **Two source CSVs are required to re-run the notebook end-to-end.**
 >
 > - `data/NC_Data.csv` — World Bank Natural Capital (Changing Wealth of Nations) wide-format CSV
-> - `data/GDP_Chained_2019_126Countries.csv` — World Bank chained-2019 GDP series for the 126 paper countries
->
-> Place both files in the `data/` folder before running the notebook. Without them, the notebook will raise a clear `FileNotFoundError`.
->
-> The supplementary `GDP_266_countries.csv` *is* included for context but is not the file the main notebook consumes.
+> - `data/GDP_Chained_2019_126Countries.csv` — World Bank chained-2019 GDP series for the 126 countries
 
 ### 5. Run the notebook
 
@@ -125,7 +123,7 @@ The `outputs/` folder contains the analysis results that are saved by the final 
 ## Background materials
 
 - `docs/NaturalCapital_report.pdf` — companion report with the underlying methodology and references.
-- **Video walkthrough:** *(link to be added — e.g. YouTube / Vimeo / Google Drive)*
+- **Video walkthrough:** *https://drive.google.com/file/d/1OwxpTRbjRQqIpAYdhfcGMNyi9Hr-8lHT/view*
 
 ## Tech stack
 
